@@ -1,5 +1,27 @@
 # IOTLink Product Description
 
+# spicecpp
+
+**中文介绍**
+
+spicecpp 是一个基于 [SpiceSharp](https://github.com/SpiceSharp/SpiceSharp) 修改和开发的 C++ 版本电路仿真项目，旨在利用 C++ 语言实现电路仿真核心功能，并在此基础上进行功能扩展和性能优化。
+
+目前项目仍处于持续开发和完善阶段，部分功能尚未完全稳定，存在一些已知及待修复的问题。开发工作正在逐步推进，包括仿真算法、器件模型、数值求解及整体运行稳定性的完善。
+
+本项目是一个持续演进中的开发项目，欢迎关注、测试和反馈问题。
+
+---
+
+# spicecpp
+
+**English Description**
+
+spicecpp is a C++ circuit simulation project derived from and modified based on [SpiceSharp](https://github.com/SpiceSharp/SpiceSharp). Its goal is to implement core circuit simulation capabilities in C++ while providing opportunities for further feature development and performance optimization.
+
+The project is currently under active development and is still being refined. Some features are not yet fully stable, and various known and unresolved bugs remain. Ongoing work focuses on improving simulation algorithms, device models, numerical solvers, and overall software stability.
+
+spicecpp is an evolving project. Feedback, testing, and contributions are welcome.
+
 ## 1. Product Overview
 
 **IOTLink** is a desktop engineering workstation for IoT connectivity, MQTT debugging, remote operations, protocol testing, automation, and AI-assisted development. It brings commonly separated tools into one workspace so engineers can configure connections, inspect data, run remote operations, edit project files, and manage repeatable tasks without constantly switching applications.
